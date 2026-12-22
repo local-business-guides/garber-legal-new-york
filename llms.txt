@@ -13,7 +13,7 @@
 - Trial attorney
 
 ## Guides
-- [Local personal injury attorney New York](https://local-business-guides.github.io/garber-legal-new-york/local-personal-injury-attorney-new-york/): Local personal injury attorney New York, practical guidance after an injury City.
+- [Choosing a personal injury attorney in New York City](https://local-business-guides.github.io/garber-legal-new-york/personal-injury-attorney/): Personal injury attorney guidance from Garber Legal in New York City, with practical steps for preparing to discuss an injury.
 - [personal injury attorney new york: get ready to talk](https://local-business-guides.github.io/garber-legal-new-york/personal-injury-attorney-new-york/): Prepare for a useful first discussion with a personal injury attorney new york clients can contact City.
 - [Injury Attorney in New York](https://local-business-guides.github.io/garber-legal-new-york/injury-attorney-new-york/): If you are looking for an injury attorney in New York, choose someone who can explain what needs to be established, what evidence may matter, and what the nex
 - [City Ceiling Collapse Attorney in New York](https://local-business-guides.github.io/garber-legal-new-york/new-york-city-ceiling-collapse-attorney/): If you’re looking for a city ceiling collapse attorney in New York, choose a lawyer who can investigate what caused the collapse, identify who may be
@@ -21,7 +21,7 @@
 - [Best Accident Lawyer in New York](https://local-business-guides.github.io/garber-legal-new-york/best-accident-lawyer-new-york/): If you are asking, "best accident lawyer in new york?" there is no independent ranking that can name the right lawyer for every case.
 - [City Personal Injury Lawyer in New York](https://local-business-guides.github.io/garber-legal-new-york/new-york-city-personal-injury-lawyer/): If you are looking for a city personal injury lawyer in New York, choose someone who can explain how the facts, evidence, and local rules may affect your clai
 - [What Should I Ask Counsel in New York Before Hiring?](https://local-business-guides.github.io/garber-legal-new-york/what-should-i-ask-counsel-in-new-york-before-hiring/): If you're asking "what should i ask counsel in new york before hiring," ask about the lawyer's experience with matters like yours, who will handle the work, h
-- [Choosing a personal injury attorney in New York City](https://local-business-guides.github.io/garber-legal-new-york/personal-injury-attorney/): Personal injury attorney guidance from Garber Legal in New York City, with practical steps for preparing to discuss an injury.
+- [Local personal injury attorney New York](https://local-business-guides.github.io/garber-legal-new-york/local-personal-injury-attorney-new-york/): Local personal injury attorney New York, practical guidance after an injury City.
 - [Affordable personal injury attorney New York](https://local-business-guides.github.io/garber-legal-new-york/affordable-personal-injury-attorney-new-york/): Affordable personal injury attorney New York, get clear guidance on legal costs City.
 - [Hiring a personal injury attorney in New York](https://local-business-guides.github.io/garber-legal-new-york/personal-injury-attorney-in-new-york/): A personal injury attorney can help you understand next steps after an injury in New York City.
 - [Best personal injury attorney New York for your case](https://local-business-guides.github.io/garber-legal-new-york/best-personal-injury-attorney-new-york/): Best personal injury attorney New York, get practical claim guidance City.
@@ -46,4 +46,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/garber-legal-new-york/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/garber-legal-new-york/news/rss.xml)
-- [Main resource site](https://garber-legal-new-york-injury-law.localwebsites.chatgpt.site)
+- [Main resource site](https://garber-legal-ny-bowery-1023b.localwebsites.chatgpt.site)
